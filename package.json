@@ -11,8 +11,8 @@
   "author": "Corbin Davenport",
   "license": "None",
   "dependencies": {
-    "@11ty/eleventy": "3.1.6",
-    "jsdom": "28.1.0",
+    "@11ty/eleventy": "3.2.0",
+    "jsdom": "31.3.0",
     "rss-parser": "3.13.0"
   }
 }
