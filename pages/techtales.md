@@ -1,6 +1,7 @@
 ---
 title: Tech Tales
 permalink: "podcast/index.html"
+description: "Tech Tales is a podcast exploring the technology world’s epic failures, forgotten successes, and everything in between."
 ---
 
 Tech Tales is a podcast exploring the technology world’s epic failures, forgotten successes, and everything in between. The show is created and hosted by me, with a revolving cast of entertaining and knowledgeable guests.

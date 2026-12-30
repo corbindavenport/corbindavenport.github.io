@@ -31,8 +31,13 @@
 	<meta property="og:title" content="{{ title }}" />
 	<meta property="og:url" content="https://corbin.io{{ page.url }}" />
 	<meta property="og:type" content="website">
-	<meta name="description" content="Corbin Davenport is a software developer, writer, and podcast host. He has worked at SerpApi, How-To Geek, XDA Developers, and other places.">
-	<meta property="og:description" content="Corbin Davenport is a software developer, writer, and podcast host. He has worked at SerpApi, How-To Geek, XDA Developers, and other places.">
+	{% if description %}
+		<meta name="description" content="{{ description }}">
+		<meta property="og:description" content="{{ description }}">
+	{% else %}
+		<meta name="description" content="Corbin Davenport is a software developer, writer, and podcast host. He has worked at SerpApi, How-To Geek, XDA Developers, and other places.">
+		<meta property="og:description" content="Corbin Davenport is a software developer, writer, and podcast host. He has worked at SerpApi, How-To Geek, XDA Developers, and other places.">
+	{% endif %}
 	{% if date %}
 		<meta property="article:published_time" content="{{ page.date.toISOString() }}">
 	{% endif %}
